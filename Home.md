@@ -31,10 +31,10 @@ Au niveau des rôles :
 
 ## Scan des esquisses finales
 
-![Visualisation par album](https://github.com/RoiPancakes/tp-dataviz/blob/master/albums.jpg)
+![Visualisation par album](https://github.com/RoiPancakes/spotiviz/blob/master/autre/albums.jpg)
 
 On a ici les stats par album, et la quantité de CO2 causé par les écoutes de cet album, avec un comparatif des 3 supports.
 
-![Visualisation Histogramme](https://github.com/RoiPancakes/tp-dataviz/blob/master/histogramme.jpg)
+![Visualisation Histogramme](https://github.com/RoiPancakes//spotiviz/blob/master/autre/histogramme.jpg)
 
 Visualisation globale de notre consommation, tout album confondu.
