@@ -52,3 +52,7 @@ Visualisation globale de notre consommation, tout album confondu.
 - 08/01 : Finalisation de la visualisation avant soutenance
 - 10/01 : Soutenance et prise en compte des remarques faites.
 - 17/01 : Version finale du projet
+
+## Notre méthode
+
+Une explication de notre démarche et notre méthode est disponible ici : [lien] (https://github.com/RoiPancakes/spotiviz/blob/master/autre/Methodologie-V2.pdf)
