@@ -41,12 +41,12 @@ Visualisation globale de notre consommation, tout album confondu.
 
 ## Cahier d'avancement
 
-21/11 : Choix du sujet analyse du box office des films les plus populaires
-04/12 : Modification du sujet, plus en lien avec le cadre du projet : analyse des émissions de CO2 liées à spotify
-05/12 : Début de récupération des données via Last FM
-19/12 : Prise en compte des remarques faites lors du peer review
-03/01 : Script d'extraction de données terminé et ajout de datasets mineurs
-07/01 : Ajout datasets de 4 personne terminés (avec maximum de données possibles)
-08/01 : Finalisation de la visualisation avant soutenance
-10/01 : Soutenance et prise en compte des remarques faites.
-17/01 : Version finale du projet
+- 21/11 : Choix du sujet analyse du box office des films les plus populaires
+- 04/12 : Modification du sujet, plus en lien avec le cadre du projet : analyse des émissions de CO2 liées à spotify
+- 05/12 : Début de récupération des données via Last FM
+- 19/12 : Prise en compte des remarques faites lors du peer review
+- 03/01 : Script d'extraction de données terminé et ajout de datasets mineurs
+- 07/01 : Ajout datasets de 4 personne terminés (avec maximum de données possibles)
+- 08/01 : Finalisation de la visualisation avant soutenance
+- 10/01 : Soutenance et prise en compte des remarques faites.
+- 17/01 : Version finale du projet
