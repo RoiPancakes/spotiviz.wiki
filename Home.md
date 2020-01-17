@@ -55,4 +55,4 @@ Visualisation globale de notre consommation, tout album confondu.
 
 ## Notre méthode
 
-Une explication de notre démarche et notre méthode est disponible ici : [lien] (https://github.com/RoiPancakes/spotiviz/blob/master/autre/Methodologie-V2.pdf)
+Une explication de notre démarche et notre méthode est disponible ici : [lien](https://github.com/RoiPancakes/spotiviz/blob/master/autre/Methodologie-V2.pdf)
