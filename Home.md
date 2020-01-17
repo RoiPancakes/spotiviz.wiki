@@ -16,7 +16,7 @@ Notre source de données principale est spotify, et nous récupérons nos donné
 
 ## Travaux importants liés au projet
 
-**Carbonaliser :** Cette extension de navigateur permet de calculer son émissions carbone lorsque l'on est sur notre navigateur. En plus de nous permettre de calculer ce que génère l'écoute d'un titre sur spotify, cela donne une visualisation globale qui ne se cantonne pas qu'au streaming de musique.  
+**Carbonaliser [lien](https://addons.mozilla.org/fr/firefox/addon/carbonalyser/) :** Cette extension de navigateur permet de calculer son émissions carbone lorsque l'on est sur notre navigateur. En plus de nous permettre de calculer ce que génère l'écoute d'un titre sur spotify, cela donne une visualisation globale qui ne se cantonne pas qu'au streaming de musique.  
  
 **Energy implication of music delivery [lien](https://api-istex-fr.docelec.univ-lyon1.fr/ark:/67375/WNG-FL6KC73F-W/fulltext.pdf?auth=ip,fede&sid=ebsco,istex-view):** Cet article de recherche traite de notre sujet en s'intéressant à l'emprunte écologique de la musique à travers ses différents supports. L'étude apporte des analyses globales là où nous allons apporter des analyses personnelles, les deux sont donc complémentaires.
 
