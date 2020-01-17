@@ -20,6 +20,8 @@ Notre source de données principale est spotify, et nous récupérons nos donné
  
 **Energy implication of music delivery [lien](https://api-istex-fr.docelec.univ-lyon1.fr/ark:/67375/WNG-FL6KC73F-W/fulltext.pdf?auth=ip,fede&sid=ebsco,istex-view):** Cet article de recherche traite de notre sujet en s'intéressant à l'emprunte écologique de la musique à travers ses différents supports. L'étude apporte des analyses globales là où nous allons apporter des analyses personnelles, les deux sont donc complémentaires.
 
+**Etude de Matt Brennan et Kyle Devine [lien](https://www.gla.ac.uk/news/archiveofnews/2019/april/headline_643297_en.html) :** Etude de l'université de Glasgow qui estime les impacts environnementaux de la consommation de données musicales, notamment le streaming, à une échelle plus large. 
+
 ## Organisation
 
 En terme d'organisation, nous avons créé un discord afin d'échanger, et le dépot du projet se trouve sur ce github.
